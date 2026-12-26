@@ -27,7 +27,7 @@ Connecting your ad accounts lets Aventor launch campaigns directly without leavi
 | Platform | Status | Features |
 |----------|--------|----------|
 | Meta Ads (Facebook/Instagram) | Live | Full campaign creation and launch |
-| Google Ads | Coming Soon | Search and Performance Max campaigns |
+| Google Ads | Live | Search and Performance Max campaigns |
 
 ## Meta Ads
 
@@ -38,29 +38,25 @@ Launch campaigns to Facebook and Instagram directly from Aventor
 **Capabilities:**
 - Create campaigns with generated creatives
 - Target audiences by demographics and interests
-- Set daily or lifetime budgets
+- Set daily budgets
 - Launch to Feed, Stories, and Reels placements
 
 **Requirements:**
-- Meta Business account
-- Active Ad Account with payment method
-- Facebook Page to advertise from
+- A Facebook login that can use your ad account and your Page
+- A Meta ad account in US dollars with a payment method
+- A Facebook Page
 
 ## Google Ads
 
-<Card title="Google Ads (Coming Soon)" icon="google" href="/integrations/google-ads">
+<Card title="Google Ads" icon="google" href="/integrations/google-ads">
 Launch Search and Performance Max campaigns
 </Card>
-
-<Info>
-Google Ads integration is currently in development. You can download your generated images and upload them to Google Ads manually.
-</Info>
 
 ## How Connections Work
 
 <Steps>
   <Step title="Click Connect">
-    Start the connection flow from the campaign launch screen or integrations settings.
+    Start the connection flow from the campaign launch screen or your account settings.
   </Step>
   <Step title="Authorize Access">
     Log in to your ad platform and grant Aventor permission to manage campaigns.
@@ -77,18 +73,19 @@ Google Ads integration is currently in development. You can download your genera
 
 <AccordionGroup>
   <Accordion title="What data does Aventor access?">
-    Aventor only accesses what's needed to launch campaigns:
+    Aventor only accesses what's needed to launch and manage campaigns:
     - Your ad accounts list (to let you select which to use)
     - Your Facebook Pages (to advertise from)
     - Campaign creation permissions
+    - Your campaigns' results and leads
 
-    We do not access personal data, messages, or unrelated account information.
+    We do not access messages or unrelated account information.
   </Accordion>
   <Accordion title="Can I disconnect my account?">
-    Yes. You can disconnect your ad platform at any time from your account settings or directly in the ad platform's settings.
+    Yes. You can remove Aventor's access at any time in the ad platform's settings, or ask us to disconnect it.
   </Accordion>
   <Accordion title="How are credentials stored?">
-    We use OAuth tokens that expire and refresh automatically. Your password is never stored - authentication happens directly with the ad platform.
+    We use OAuth tokens. Your password is never stored - authentication happens directly with the ad platform.
   </Accordion>
 </AccordionGroup>
 

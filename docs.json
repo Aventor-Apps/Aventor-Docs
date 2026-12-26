@@ -46,8 +46,7 @@
               "create-ads/brand-enrichment",
               "create-ads/assets-attachments",
               "create-ads/generate-images",
-              "create-ads/edit-variations",
-              "create-ads/preview-export"
+              "create-ads/edit-variations"
             ]
           },
           {
@@ -85,10 +84,12 @@
       }
     ]
   },
+  "redirects": [
+    { "source": "/create-ads/preview-export", "destination": "/campaigns/review-launch" }
+  ],
   "footer": {
     "socials": {
-      "x": "https://x.com/aventor_ai",
-      "github": "https://github.com/tj150695/Aventor"
+      "x": "https://x.com/aventor_ai"
     }
   }
 }
