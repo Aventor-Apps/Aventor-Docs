@@ -12,14 +12,11 @@ Connect your Meta Ads account to launch campaigns directly to Facebook and Insta
 Before connecting, ensure you have:
 
 <AccordionGroup>
-  <Accordion title="Meta Business Account">
-    A Meta Business Manager account is required. Create one at [business.facebook.com](https://business.facebook.com) if you don't have one.
-  </Accordion>
   <Accordion title="Active Ad Account">
     An Ad Account with:
     - Payment method configured
     - Billing information set up
-    - Country/currency settings configured
+    - US dollars as its currency
     - Account in good standing (not restricted)
   </Accordion>
   <Accordion title="Facebook Page">
@@ -27,11 +24,13 @@ Before connecting, ensure you have:
   </Accordion>
 </AccordionGroup>
 
+No ad accounts, Page or tracking yet? Aventor's team sets them up for free. You invite the team in; no passwords are shared.
+
 ## Connecting Your Account
 
 <Steps>
   <Step title="Start Connection">
-    Click **Connect Meta** when launching a campaign or from the integrations menu.
+    Click **Connect Meta** when launching a campaign or from your account settings.
   </Step>
   <Step title="Log In to Facebook">
     You'll be redirected to Facebook to log in with your credentials.
@@ -57,10 +56,10 @@ When connecting, you'll be asked to grant these permissions:
 | `ads_read` | Read campaign performance data |
 | `business_management` | Access your business assets |
 | `pages_read_engagement` | Read your Pages for ad identity |
-
-<Note>
-These are the minimum permissions required for Aventor to launch campaigns. We only access what's needed for campaign creation.
-</Note>
+| `pages_show_list` | List your Pages so you can choose one |
+| `pages_manage_ads` | Create lead forms on your Page |
+| `instagram_basic` | Show your Instagram account so ads can use it |
+| `leads_retrieval` | Bring your form leads into Aventor (asked only for lead forms) |
 
 ## What Aventor Can Do
 
@@ -68,7 +67,7 @@ With a connected Meta account, Aventor can:
 
 - **Create Campaigns** - Set up new ad campaigns with your generated creatives
 - **Configure Targeting** - Apply audience settings (age, location, interests)
-- **Set Budgets** - Configure daily or lifetime spending
+- **Set Budgets** - Configure daily spending
 - **Launch Ads** - Submit campaigns directly to Meta for review
 
 ## What Aventor Cannot Do
@@ -76,8 +75,7 @@ With a connected Meta account, Aventor can:
 Aventor does not:
 
 - Access your personal Facebook profile
-- Read your messages or private data
-- Modify existing campaigns not created by Aventor
+- Read your messages
 - Store your Facebook password
 
 ## After Connection
@@ -92,18 +90,11 @@ Once connected, you can:
 
 ### Disconnect
 
-To disconnect your Meta account:
+Remove Aventor's access to your Meta account at any time, in [Meta's Business Integrations settings](https://www.facebook.com/settings?tab=business_tools), or ask us to disconnect it.
 
-1. Go to your account settings in Aventor
-2. Click **Disconnect** next to Meta Ads
-3. Optionally, revoke access in your [Facebook Settings](https://www.facebook.com/settings?tab=business_tools) as well
+### Reconnect
 
-### Token Refresh
-
-Your connection uses secure OAuth tokens that:
-- Refresh automatically before expiration
-- Do not require you to log in again
-- Can be revoked at any time
+Your Meta connection can expire. Ads that are running keep running, but Aventor can't change or pause them until you reconnect.
 
 <Warning>
 If your connection stops working, you may need to reconnect. This can happen if you change your Facebook password or revoke access in Facebook settings.
@@ -132,7 +123,7 @@ If your connection stops working, you may need to reconnect. This can happen if 
     Check Meta Ads Manager for specific error messages.
   </Accordion>
   <Accordion title="Wrong account connected">
-    Disconnect the current account and reconnect with the correct Facebook credentials.
+    Reconnect with the correct Facebook credentials.
   </Accordion>
 </AccordionGroup>
 
@@ -140,14 +131,11 @@ If your connection stops working, you may need to reconnect. This can happen if 
 
 After launching a campaign through Aventor:
 
-1. **Campaign Submitted** - Your campaign is sent to Meta
-2. **Meta Review** - Meta reviews your ads (typically within 24 hours)
-3. **Approval** - Once approved, ads start delivering
-4. **Monitoring** - Track performance in [Meta Ads Manager](https://www.facebook.com/adsmanager)
+1. **Human review** - An Aventor team member reviews each campaign before it runs.
+2. **Launch** - Campaigns start as soon as they're approved, or when you press Start, whichever you choose.
+3. **Meta Review** - Meta reviews your ads (typically within 24 hours)
 
-<Tip>
-Aventor creates the campaign but does not manage ongoing optimization. Use Meta Ads Manager for performance monitoring, A/B testing, and adjustments.
-</Tip>
+The optimizer looks after budget, bids and ads for a campaign set. Every morning Aventor AI checks each launch. Each change is listed with an Undo where it can still be reversed.
 
 ## Supported Placements
 
@@ -160,7 +148,7 @@ Campaigns launched through Aventor can appear on:
 - **Facebook Reels** - Short-form video feed
 - **Instagram Reels** - Short-form video feed
 
-Placements are configured automatically based on your creative dimensions.
+Placements are configured automatically.
 
 ## Next Steps
 
